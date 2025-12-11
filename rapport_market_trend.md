@@ -2,6 +2,8 @@
 
 **Nom et Prénom :** Zaid CHAFIK  
 **Numéro Apogée :** 22006193  
+![5814531b-ecac-49df-bd11-e93d8c7d0633](https://github.com/chafikzaidencg-collab/22006193-ZAID-CHAFIK/blob/main/5814531b-ecac-49df-bd11-e93d8c7d0633.jpg?raw=true)
+
 **Sujet :** Prédiction de Tendances de Marché (Market Trend Prediction)
 
 ## SOMMAIRE
